@@ -1,0 +1,80 @@
+/* My Media 150 website stylesheet */
+
+body {
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 14px;
+  background-color: #fff8dc;
+  color: #222222;
+  margin: 0;
+}
+
+/* navigation bar at the top */
+nav {
+  background-color: #1e3a8a;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+nav div {
+  display: inline-block;
+  margin: 0 15px;
+}
+nav a:link, nav a:visited { color: white; }
+nav a:hover { color: yellow; }
+
+a { color: darkred; }
+a:hover { color: orange; }
+
+h1 {
+  text-align: center;
+  color: #1e3a8a;
+  border-bottom: 3px solid #1e3a8a;
+  width: 700px;
+  max-width: 90%;
+  margin: 30px auto 10px auto;
+  padding-bottom: 8px;
+}
+
+/* boxes that hold the content */
+.oral, .homework, .reading, .work {
+  background-color: white;
+  border: 2px solid #1e3a8a;
+  width: 700px;
+  max-width: 85%;
+  margin: 25px auto;
+  padding: 20px;
+}
+
+/* home page picture and statement */
+.img {
+  width: 700px;
+  max-width: 90%;
+  margin: 30px auto;
+  overflow: hidden;
+}
+.img img {
+  float: left;
+  border: 4px solid #1e3a8a;
+  margin-right: 20px;
+}
+.statement p { margin: 0; }
+
+/* homework images */
+.gallery { margin-top: 15px; }
+.gallery figure { margin: 0 0 20px 0; }
+.gallery img {
+  max-width: 100%;
+  border: 3px solid black;
+}
+figcaption { font-size: 12px; color: gray; }
+
+/* previous / next links */
+.pager {
+  width: 700px;
+  max-width: 90%;
+  margin: 20px auto 40px auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+li { margin: 6px; }
